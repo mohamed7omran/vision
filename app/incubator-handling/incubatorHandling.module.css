@@ -1,0 +1,48 @@
+:root {
+  --primary-color: #2e2e2e;
+  --btn-color: #8a8a8a;
+}
+.page {
+  text-align: center;
+  padding: 40px;
+  
+  color: var(--primary-color);
+}
+
+.table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 90%;
+  color: var(--primary-color);
+  table-layout: fixed;
+}
+
+.table th, .table td {
+  border: 1px solid var(--primary-color);
+  padding: 10px;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.table th {
+  background-color: #f4f4f4;
+}
+.table input, .table select  {
+background-color: #ffffff;
+color: var(--primary-color);
+border: 0;
+}
+@media (max-width: 800px) {
+  .table {
+    font-size: 10px;
+  }
+  .table input, .table select  {
+font-size: 10;
+  }
+  .table th, .table td {
+    padding: 5px;
+  }
+
+}
